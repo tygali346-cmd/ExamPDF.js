@@ -1,0 +1,23 @@
+{
+  "name": "exampdf-local",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "npm run build",
+    "build": "node build.js"
+  },
+  "private": true,
+  "dependencies": {
+    "@tesseract.js-data/aze": "^1.0.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/tur": "^1.0.0",
+    "pdfjs-dist": "^5.4.624",
+    "tesseract.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.2"
+  }
+}

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="az">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>ExamPDF.js</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #f2f5f9;
+      color: #142741;
+      font: 16px/1.5 system-ui;
+      margin: 0 auto;
+      padding: 24px;
+      max-width: 940px;
+    }
+    header,
+    section,
+    article {
+      border-radius: 18px;
+      background: white;
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+    header {
+      background: #112942;
+      color: white;
+    }
+    b {
+      color: #60e7ce;
+    }
+    h1 {
+      font-size: clamp(25px, 5vw, 40px);
+      line-height: 1.13;
+      margin: 24px 0 10px;
+    }
+    button,
+    select,
+    .pick {
+      border: 0;
+      border-radius: 10px;
+      background: #e3edf5;
+      color: #13294a;
+      font: 600 15px system-ui;
+      padding: 12px;
+      cursor: pointer;
+      display: inline-block;
+      margin: 4px 0;
+    }
+    .pick,
+    #save {
+      background: #48e0c0;
+      color: #072f34;
+    }
+    textarea {
+      width: 100%;
+      height: 200px;
+      font: 15px/1.5 monospace;
+      border: 1px solid #bbcddd;
+      padding: 12px;
+      border-radius: 12px;
+    }
+    summary {
+      cursor: pointer;
+      padding: 12px 0;
+    }
+    article {
+      border-left: 5px solid #23a78c;
+      overflow-wrap: anywhere;
+    }
+    article.warn {
+      border-color: #e09a32;
+    }
+    small {
+      color: #805010;
+    }
+    button:disabled {
+      opacity: 0.45;
+    }
+    p {
+      margin: 8px 0;
+    }
+    canvas {
+      max-width: 100%;
+    }
+    input {
+      accent-color: teal;
+    }
+  </style>
+  <header>
+    <b>ExamPDF.js　/　0.1</b>
+    <h1>Testləri PDF-dən çıxar</h1>
+    <p>Fayl cihazında emal olunur. İnternet tələb olunmur.</p>
+  </header>
+  <section>
+    <label for="lang">Skan dili</label>
+    <select id="lang">
+      <option value="aze">Azərbaycan</option>
+      <option value="tur">Türkçe</option>
+      <option value="eng">English</option>
+    </select>
+    <label><input type="checkbox" id="force" /> Bütün səhifələrdə OCR</label>
+    <p>
+      <button class="pick" id="pick">PDF seç</button>
+      <input hidden id="file" type="file" accept=".pdf" />
+      <button id="sample">Nümunəni sına</button>
+    </p>
+    <details id="edit">
+      <summary>Mətni daxil et və ya düzəlt</summary>
+      <textarea
+        id="raw"
+        aria-label="Test mətni"
+        placeholder="1. Sual&#10;A) ... B) ... C) ... D) ... E) ...&#10;Cavablar&#10;1-B"
+      ></textarea
+      ><button id="parse">Yenidən təhlil et</button>
+    </details>
+    <div role="status" id="status">
+      Başlamaq üçün PDF seç və ya nümunəni sına.
+    </div>
+    <details id="preview" hidden>
+      <summary>Orijinal səhifəyə bax</summary>
+      <select id="pages" aria-label="Səhifə"></select
+      ><canvas></canvas>
+    </details>
+  </section>
+  <button id="save" disabled>JSON endir ↓</button>
+  <p id="stats"></p>
+  <main></main>
+  <script type="module">
+    /*APP*/
+  </script>
+</html>
