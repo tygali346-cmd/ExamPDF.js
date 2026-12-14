@@ -1,5 +1,9 @@
 # ExamPDF.js
 
+[Try the browser demo](https://tygali346-cmd.github.io/ExamPDF.js/) · [Report a parsing issue](https://github.com/tygali346-cmd/ExamPDF.js/issues/new)
+
+Try the built-in sample without uploading an exam. Select **Nümunəni sına**, check the three extracted answers (B, C, A), then choose **JSON endir**.
+
 An offline browser tool and ES module for reviewing numbered multiple-choice exams in Azerbaijani, Turkish and English.
 
 **Başlanğıc** — ExamPDF.html faylını müasir Chrome brauzerində açın. PDF seçin, skan dilini göstərin və çıxarılan sualları yoxlayın. Düzəliş üçün mətn bölməsini açın, sonra yenidən təhlil edib JSON endirin. Səhifə sərhədlərini saxlamaq üçün mövcud səhifə ayırıcılarını silməyin.
@@ -30,4 +34,5 @@ Report an issue with a minimal synthetic example, expected JSON and actual outpu
 
 ## Distribution
 
-Public preview. No license has been selected for the original code yet. See THIRD_PARTY.txt for dependencies.
+Original ExamPDF.js code is licensed under the [GNU GPL version 3 only](LICENSE) (SPDX GPL-3.0-only). Third-party components retain their respective licenses. See THIRD_PARTY.txt for dependencies.
+
